@@ -99,7 +99,7 @@
   "variant": 1,
   "icon": "12662.png",
   "fee": 0,
-  "rate": 50,
+  "rate": 100.0,
   "materials": [
    {
     "name": "노송의가지",
@@ -346,7 +346,7 @@
   "variant": 1,
   "icon": "16831.png",
   "fee": 0,
-  "rate": 20,
+  "rate": 50.0,
   "materials": [
    {
     "name": "석영",
